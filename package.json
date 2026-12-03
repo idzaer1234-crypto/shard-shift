@@ -1,0 +1,13 @@
+{
+  "name": "shard-shift",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small, mobile-first grid puzzle game built for the Tari community.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/engine.js && node --check src/main.js && node --check tests/engine.test.mjs"
+  }
+}
+
+[executed on device: localhost (f7b66533-5ca1-446b-85d6-162bf7b58293)]

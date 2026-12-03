@@ -25,4 +25,7 @@ Open `http://127.0.0.1:8765` in a browser on the same device. To open from anoth
 
 ## Project status
 
-Local source created and automated engine tests included. Human play/visual verification, public hosting, Lobby registration and contest submission are not claimed. Tari Lobby's public write and game-publishing endpoints are disabled; maintainer review/registration is required for a Lobby listing.
+- Public GitHub Pages game URL: https://idzaer1234-crypto.github.io/shard-shift/ (HTTP 200 verified on 3 December 2026).
+- Public source repository: https://github.com/idzaer1234-crypto/shard-shift
+- Automated engine tests: 10 passed, 0 failed; JavaScript syntax checks passed.
+- Ootle Lobby listing and contest submission are **not yet confirmed**. See `LOBBY_SUBMISSION.md` for the maintainer review request and accurate scope disclosure. This is currently a standalone browser game, not an Ootle-native app.

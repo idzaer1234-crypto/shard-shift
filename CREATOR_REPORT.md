@@ -13,12 +13,16 @@
 - HTTP smoke test: local server served the page and game engine module.
 - Headless Firefox: rendered a 390 × 844 mobile viewport; preview saved as `preview.png`.
 - All four sectors checked for a safe route to completion using breadth-first search.
-- Git checks: local commit `c01dec7` created; source and documentation files uploaded to the public GitHub repository. The rendered `preview.png` remains on the Android device and is not included in the GitHub upload.
+- Git checks: public repository `idzaer1234-crypto/shard-shift`; latest published commit before this submission update: `5b6e814e1cdf4402e1560bf87b0f020570dd269c`. `preview.png` is tracked in Git and present in the public repository.
 
-## Tari Lobby status
-The Lobby was inspected through its public pages and public read-only API. The current public API exposes listings and creator resources, but no project-creation or publishing route; the site guidance says public write actions are disabled. Therefore this prototype is **not uploaded, listed, or published on lobby.tari.com**. No claim, token, wallet, or reward action was attempted.
+## Public hosting and Tari Lobby status
+- GitHub Pages was enabled for the public `main` branch at the repository root on 3 December 2026.
+- Pages build reached `built`; public game URL returned HTTP 200: https://idzaer1234-crypto.github.io/shard-shift/.
+- The Ootle Lobby public project description says current community listings are handled through a separate reviewed content process; direct Lobby publication from Workbench is unfinished. No public project-submission endpoint was found during this check.
+- A maintainer-review request has been prepared in `LOBBY_SUBMISSION.md`. The project is accurately described as a standalone browser game, not an Ootle-native app.
+- **Not yet submitted to or approved by the Lobby team.** No claim, token, wallet signature, or reward action was attempted.
 
 ## Next gate
-A creator-side upload/publish interface or an authorized project workspace is required before this can be submitted to the Lobby. The current local build is ready for review and further integration.
+Post the prepared review request in the Tari Community Projects category or contact the Lobby maintainer in the existing Ootle Lobby discussion, then retain the post URL and maintainer response as submission evidence.
 
 [executed on device: localhost (f7b66533-5ca1-446b-85d6-162bf7b58293)]

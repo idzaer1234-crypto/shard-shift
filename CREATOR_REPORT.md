@@ -13,7 +13,7 @@
 - HTTP smoke test: local server served the page and game engine module.
 - Headless Firefox: rendered a 390 × 844 mobile viewport; preview saved as `preview.png`.
 - All four sectors checked for a safe route to completion using breadth-first search.
-- Git staged diff whitespace check: passed; files are staged locally, not committed or pushed.
+- Git checks: local commit `c01dec7` created; source and documentation files uploaded to the public GitHub repository. The rendered `preview.png` remains on the Android device and is not included in the GitHub upload.
 
 ## Tari Lobby status
 The Lobby was inspected through its public pages and public read-only API. The current public API exposes listings and creator resources, but no project-creation or publishing route; the site guidance says public write actions are disabled. Therefore this prototype is **not uploaded, listed, or published on lobby.tari.com**. No claim, token, wallet, or reward action was attempted.

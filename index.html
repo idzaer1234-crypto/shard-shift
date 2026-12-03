@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10151f">
+  <meta name="description" content="A compact signal-routing puzzle. Collect every energy shard and reach the beacon.">
+  <title>Shard Shift — Tari Community Game</title>
+  <link rel="icon" href="assets/cover.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Shard Shift home"><span class="brand-mark">◆</span><span>SHARD<span class="brand-light">SHIFT</span></span></a>
+      <button id="sound-toggle" class="quiet-button" type="button" aria-pressed="false">Sound: off</button>
+    </header>
+
+    <section class="intro" id="top">
+      <p class="eyebrow">SIGNAL ROUTING // FIELD TEST 01</p>
+      <h1>Find the <span>signal.</span></h1>
+      <p class="lede">Collect every energy shard. Dodge the static. Bring the beacon back online.</p>
+    </section>
+
+    <section class="game-panel" aria-label="Game area">
+      <div class="stats-row">
+        <div class="stat"><span class="stat-label">SECTOR</span><strong id="level-label">01 / 04</strong></div>
+        <div class="stat"><span class="stat-label">SHARDS</span><strong id="shard-count">0 / 3</strong></div>
+        <div class="stat"><span class="stat-label">HEARTS</span><strong id="heart-count" class="hearts">♥♥♥</strong></div>
+        <div class="stat"><span class="stat-label">MOVES</span><strong id="move-count">0</strong></div>
+      </div>
+      <div class="board-wrap">
+        <div id="board" class="board" role="group" aria-label="Puzzle grid"></div>
+        <div id="result-overlay" class="result-overlay" hidden>
+          <div class="result-card">
+            <p class="eyebrow">TRANSMISSION UPDATE</p>
+            <h2 id="result-title">SECTOR CLEARED</h2>
+            <p id="result-text"></p>
+            <button id="result-action" class="primary-button" type="button">Next sector</button>
+          </div>
+        </div>
+      </div>
+      <div class="message-line" aria-live="polite"><span class="pulse-dot"></span><span id="message">Collect every shard. Then reach the beacon.</span></div>
+      <div class="controls" aria-label="Movement controls">
+        <button class="move-button up" data-direction="up" aria-label="Move up">▲</button>
+        <button class="move-button left" data-direction="left" aria-label="Move left">◀</button>
+        <button class="move-button down" data-direction="down" aria-label="Move down">▼</button>
+        <button class="move-button right" data-direction="right" aria-label="Move right">▶</button>
+      </div>
+      <div class="action-row"><button id="restart" class="quiet-button" type="button">↺ Restart sector</button><span class="hint">Swipe the board or use the arrows</span></div>
+    </section>
+
+    <section class="howto">
+      <div><span class="legend shard-legend">✦</span><strong>Collect</strong><p>Find every shard before the exit opens.</p></div>
+      <div><span class="legend static-legend">⌁</span><strong>Avoid</strong><p>Static costs a heart and sends you back.</p></div>
+      <div><span class="legend beacon-legend">◎</span><strong>Escape</strong><p>Reach the beacon to clear the sector.</p></div>
+    </section>
+    <footer><span>SHARD SHIFT</span><span>IN-GAME SHARDS HAVE NO CASH OR TOKEN VALUE</span></footer>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
